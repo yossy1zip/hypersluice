@@ -1,6 +1,6 @@
 # hypersluice
 
-A local HTTP sluice for Hyperliquid's read-only `/info` API.
+A rate-limit-aware local proxy for Hyperliquid's read-only `/info` API: priority lanes, a shared weight bucket, caching and request coalescing.
 
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 [![CI](https://github.com/yossy1zip/hypersluice/actions/workflows/ci.yml/badge.svg)](https://github.com/yossy1zip/hypersluice/actions/workflows/ci.yml)
